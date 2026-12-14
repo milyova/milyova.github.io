@@ -1,10 +1,11 @@
-function calcAreaRectangle() {
+function calcDataRectangle() {
     // взять данные пользователя
-    let a = document.getElementById('inputLenghtSide1').value;
-    let b = document.getElementById('inputLenghtSide2').value;
+    let a = Number(document.getElementById('inputLenghtSide1').value);
+    let b = Number(document.getElementById('inputLenghtSide2').value);
     // сделать расчеты
-    let res = Number(a) * Number(b);
+    let resAreaCalc = a*a;
+    let resPerimeterCalc = (a+a)*2;
     // выдать результат
-    let currentText = document.getElementById('resultCalc').textContent;
-    document.getElementById('resultCalc').textContent = `Площадь прямоугольника: ${res} кв.см`;
+    document.getElementById('resultAreaCalc').textContent = `Площадь прямоугольника: ${resAreaCalc} кв.см`;
+    document.getElementById('resultPerimetrCalc').textContent = `Периметер прямоугольника: ${resPerimeterCalc} см`;
 }

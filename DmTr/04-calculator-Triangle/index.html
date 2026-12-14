@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор треугольника</title>
+    <style>
+        div {
+            display: flex;
+            flex-direction: column;
+            gap: 0.3rem;
+            max-width: 250px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Калькулятор треугольника</h2>
+    <div>
+        <input id="inputTriangleSize1" type="number" placeholder="Введите длину 1 стороны">
+        <input id="inputTriangleSize2" type="number" placeholder="Введите длину 2 стороны">
+        <input id="inputTriangleSize3" type="number" placeholder="Введите длину 3 стороны">
+        <button onclick="calcAreaTriangle()">Рассчитать</button>
+    </div>
+    <p id="resultAreaTriangle">Площадь треугольника по 3 сторонам:</p>
+    <script src="script.js"></script>
+</body>
+
+</html>

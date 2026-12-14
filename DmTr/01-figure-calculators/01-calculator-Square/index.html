@@ -4,17 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Площадь квадрата</title>
+    <title>Калькулятор квадрата</title>
 </head>
 
 <body>
-    <h1>Калькулятор площади квадрата</h1>
+ <section>
+    <h2>Калькулятор квадрата</h2>
     <!-- поле ввода стороны квадрата -->
-    <input id="inputSide" type="number" placeholder="Введите длину стороны в см">
+    <input id="inputLenghtSide" type="number" placeholder="Введите длину стороны в см">
     <!-- кнопка -->
-    <button onclick="calcAreaSquare()">Рассчитать</button>
+    <button onclick="calcDataSquare()">Рассчитать</button>
     <!-- вывод результатов -->
-    <p id="resultCalc"></p>
+    <p id="resultAreaCalc">Площадь квадрата:</p>
+    <p id="resultPerimeterCalc">Периметр квадрата:</p>
+ </section>
+
+
 
     <script src="script.js"></script>
 

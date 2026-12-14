@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Иноходь — конные прогулки по Алтаю</title>
+<meta name="description" content="Выберите конную прогулку по Алтаю и согласуйте дату с проводником в WhatsApp.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#191613;--ivory:#f3ecdf;--gold:#ddbc8b;--line:#cbb79950}
+body{margin:0;background:var(--ink);color:var(--ivory);font:16px/1.55 Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--gold)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,.logo{font:400 1em/1 'Times New Roman',serif;letter-spacing:-.045em}
+.wrap{width:86%;max-width:1600px;margin:auto}
+.cover{background:#000;position:relative;isolation:isolate;overflow:hidden}
+.portrait{position:absolute;width:65%;height:100%;right:-2%;object-fit:cover;object-position:50% 34%;z-index:-2}
+.cover:before{content:'';position:absolute;inset:0;background:linear-gradient(#000c,transparent 16%),linear-gradient(90deg,black 16%,transparent 60%),linear-gradient(transparent 65%,#000b);z-index:-1}
+header,nav,.logo,.cta,footer,.bottom,.choice,.brand{display:flex;align-items:center;justify-content:space-between;gap:24px}
+header{height:96px;border-bottom:1px solid var(--line);font-size:14px}
+.logo{gap:12px;font-size:23px;letter-spacing:.14em}
+.logo svg{color:var(--gold);width:38px}
+nav{gap:3vw}
+.intro{min-height:clamp(520px,66svh,950px);display:flex;flex-direction:column;justify-content:center;align-items:start;padding:60px 0}
+.eyebrow{display:flex;align-items:center;gap:16px;text-transform:uppercase;letter-spacing:.23em;font-size:11px;color:var(--gold)}
+.eyebrow:before{content:'';width:42px;border-top:1px solid}
+h1{font-size:clamp(88px,9.3vw,182px);line-height:.9;margin:32px 0 46px}
+em{font-weight:400;color:var(--gold)}
+.cta{cursor:pointer;background:var(--gold);color:#17130f;border:0;font:16px Arial;gap:48px;padding:17px 25px;transition:background .2s}
+.cta:hover{color:black;background:var(--ivory)}
+.cta span,.choice span{font-size:23px;line-height:1}
+.bottom{border-top:1px solid var(--line);padding:24px 0;min-height:calc(34svh - 96px);max-height:200px}
+.brand{font-size:14px;line-height:1.55}
+.brand img{width:122px;height:76px;object-fit:cover}
+.brand span{display:block;color:var(--gold);font:italic 24px Georgia,serif}
+.down{display:grid;place-items:center;width:50px;height:50px;border:1px solid var(--line);border-radius:100%;font-size:22px}
+section{padding:clamp(65px,8vw,150px) 0}
+.paper{background:var(--ivory);color:var(--ink)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}
+figure img{display:block;width:100%;height:clamp(480px,42vw,760px);object-fit:cover;object-position:47% center}
+figcaption{font-size:12px;color:#635a50;margin-top:10px}
+.paper .eyebrow,.paper a:hover{color:#785636}
+h2{font-size:clamp(48px,5.5vw,110px);margin:24px 0 36px}
+.choice{padding:24px 0;border-top:1px solid #19161344}
+.choice:last-child{border-bottom:1px solid #19161344}
+.choice p{font-size:15px;max-width:420px;color:#594f45}
+h3{font-size:clamp(28px,2.4vw,48px);margin-bottom:12px}
+.choice span{border:1px solid #19161355;padding:13px;border-radius:100%;transition:transform .2s}
+.choice:hover span{transform:translate(3px,-3px)}
+#booking p{max-width:420px;color:#d0c7ba}
+form{display:grid;grid-template-columns:3fr 2fr;gap:32px 18px;color-scheme:dark}
+label{min-width:0;font-size:14px;color:var(--gold)}
+select,input{display:block;width:100%;min-width:0;font:18px Georgia;background:var(--ink);color:var(--ivory);height:52px;border:0;border-bottom:1px solid var(--line);border-radius:0}
+label:first-child,button{grid-column:1/-1}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;flex-wrap:wrap;color:#d0c7ba}
+@media(max-width:850px){
+nav{display:none}
+.split{grid-template-columns:1fr;gap:40px}
+figure img{height:auto}
+.portrait{width:88%;right:-17%}
+}
+@media(max-width:620px){
+.wrap{width:89%}
+header{height:72px;font-size:12px;gap:8px}
+.logo{font-size:16px;gap:6px}
+.logo svg{width:29px}
+.portrait{width:100%;height:78%;right:-13%;object-position:center 25%}
+.cover:before{background:linear-gradient(transparent 25%,#0005 44%,black 78%),linear-gradient(90deg,#0009,transparent)}
+.intro{min-height:max(555px,calc(100svh - 175px));justify-content:end;padding:160px 0 34px}
+h1{font-size:18vw;margin:22px 0 28px}
+.eyebrow{font-size:10px;letter-spacing:.16em}
+.bottom{padding:18px 0;min-height:0}
+.brand{gap:14px;font-size:12px}
+.brand span{font-size:19px}
+.brand img{width:82px;height:60px}
+.down{width:38px;height:38px}
+.cta{font-size:15px;padding:16px 18px;gap:24px}
+.choice{gap:14px}
+.choice span{padding:9px}
+footer{gap:14px}
+}
+</style>
+</head>
+<body>
+<main>
+<div class="cover" id="top">
+<img class="portrait" src="portrait.jpg" fetchpriority="high" alt="Светлая лошадь в уздечке на чёрном фоне">
+<div class="wrap">
+<header>
+<a class="logo" href="#top"><svg viewBox="0 0 44 52" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 2 41 13v22L22 50 3 35V13Z M14 41Q29 33 26 21L17 30l-5-4 9-12 1-6 4 6q12 4 7 23M21 19l2-1M11 33l5 4"/></svg>ИНОХОДЬ</a>
+<nav><a href="#routes">Маршруты</a><a href="#booking">Запись на прогулку</a></nav>
+<a href="tel:+79999999999">+7 999 999-99-99</a>
+</header>
+<div class="intro">
+<div class="eyebrow">Конные прогулки</div>
+<h1>Верхом<br><em>по Алтаю</em></h1>
+<a class="cta" href="#booking">Записаться на прогулку <span>↗</span></a>
+</div>
+<div class="bottom">
+<a class="brand" href="#routes"><img src="ride.jpg" alt=""><div><span>Два маршрута</span>От берега реки до перевала</div></a>
+<a class="down" href="#routes" aria-label="Перейти к маршрутам">↓</a>
+</div>
+</div>
+</div>
+<section class="paper" id="routes">
+<div class="wrap split">
+<figure><img src="ride.jpg" alt="Два всадника на тропе в горной долине"><figcaption>Кыргызстан · Фотография Spenser Sembrat</figcaption></figure>
+<div>
+<div class="eyebrow">Маршруты</div>
+<h2>Куда поедем?</h2>
+<a class="choice" href="#booking"><div><h3>Вдоль Катуни</h3><p>Для первой прогулки верхом. Пойдём шагом по береговой тропе и остановимся у воды, чтобы отдохнуть и сделать фотографии.</p></div><span>↗</span></a>
+<a class="choice" href="#booking"><div><h3>На перевал</h3><p>Для тех, кто уверенно держится в седле. Через хвойный лес поднимемся на открытый склон с видом на долину.</p></div><span>↗</span></a>
+</div>
+</div>
+</section>
+<section class="wrap split" id="booking">
+<div>
+<div class="eyebrow">Запись на прогулку</div>
+<h2>Выберите <em>дату</em></h2>
+<p>Откроется WhatsApp с готовой заявкой. Отправьте её, чтобы узнать стоимость и свободное время. Прогулка забронирована после подтверждения проводника.</p>
+</div>
+<form>
+<label>Маршрут<select name="route"><option>Помогите выбрать</option><option>Вдоль Катуни</option><option>На перевал</option></select></label>
+<label>Дата прогулки<input type="date" name="day" required></label>
+<label>Участники<input type="number" name="guests" min="1" value="2" required></label>
+<button class="cta">Продолжить в WhatsApp <span>↗</span></button>
+</form>
+</section>
+</main>
+<footer class="wrap"><a href="#top">Иноходь ↑</a><div>Фото · <a href="https://unsplash.com/photos/uoQAz5EWwTo">Stephane Hurbe</a> и <a href="https://unsplash.com/photos/QTMq_ra4nyM">Spenser Sembrat</a> · <a href="https://unsplash.com/license">Unsplash</a></div><a href="https://wa.me/79999999999">Написать в WhatsApp</a></footer>
+<script>
+const form = document.querySelector('form')
+const {route, day, guests} = form.elements
+function updateDate() {
+  day.min = new Intl.DateTimeFormat('sv-SE', {timeZone:'Asia/Barnaul'}).format(new Date())
+}
+updateDate()
+day.addEventListener('focus', updateDate)
+document.querySelectorAll('.choice').forEach(link => {
+  link.onclick = () => { route.value = link.querySelector('h3').textContent }
+})
+form.onsubmit = event => {
+  event.preventDefault()
+  updateDate()
+  if (!form.reportValidity()) return
+  const date = day.value.split('-').reverse().join('.')
+  const message = `Здравствуйте! Хочу записаться на конную прогулку по Алтаю. Маршрут — ${route.value}. Дата — ${date}. Участников — ${guests.value}. Подскажите стоимость и свободное время.`
+  location.href = 'https://wa.me/79999999999?text=' + encodeURIComponent(message)
+}
+</script>
+</body>
+</html>

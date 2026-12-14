@@ -1,8 +1,10 @@
-function calcAreaSquare() {
+function calcDataSquare() {
     // взять данные пользователя
-    let a = document.getElementById('inputSide').value;
+    let a = Number(document.getElementById('inputLenghtSide').value);
     // сделать расчеты
-    let res = Number(a) * Number(a);
+    let resArea = a * a;
+    let resPerimeter = (a + a)*2;
     // выдать результат
-    document.getElementById('resultCalc').textContent = "Площадь квадрата: " + res + " кв.см";
+    document.getElementById('resultAreaCalc').textContent = "Площадь квадрата: " + resArea + " кв.см";
+    document.getElementById('resultPerimeterCalc').textContent = "Периметр квадрата: " + resPerimeter + " см";
 }
